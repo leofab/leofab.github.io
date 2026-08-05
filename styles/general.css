@@ -308,6 +308,46 @@
   }  
 
 /**************************/
+/* PROJETOS SECTION */
+/**************************/
+
+.section-projetos {
+  padding: 9.6rem 0;
+  background-color: #fdf2e9;
+}
+
+.project-card {
+  background-color: #fffcfa;
+  border-radius: 11px;
+  overflow: hidden;
+  box-shadow: 0 1.2rem 3.2rem rgba(0, 0, 0, 0.06);
+  transition: transform 200ms ease-in-out;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-img {
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 2.4rem 3.2rem 3.2rem 3.2rem;
+}
+
+.project-content .heading-tertiary {
+  margin-bottom: 1.6rem;
+}
+
+.project-content .step-description {
+  font-size: 1.6rem;
+  margin-bottom: 2.4rem;
+}
+
+/**************************/
 /* GENRAL REUSABLE COMPONENTS */
 /**************************/
 
