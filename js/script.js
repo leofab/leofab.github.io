@@ -1,8 +1,21 @@
 // Smooth scrolling animation
 
 const about = document.querySelector('#sobre');
+const navCta = document.querySelector('#projetos');
+const navCtaBtns = document.querySelectorAll('.nav-cta');
 const aboutBtns = document.querySelectorAll('.about');
+const btnNavEl = document.querySelector(".btn-mobile-nav");
+const headerEl = document.querySelector(".header");
 
+navCtaBtns.forEach(cta => {
+  cta.addEventListener('click', (e) => {
+    e.preventDefault();
+    navCta.scrollIntoView({
+      behavior: 'smooth'
+    });
+    headerEl.classList.toggle("nav-open");
+  })
+});
 
 aboutBtns.forEach(btn => {
   btn.addEventListener('click', (e) => {
@@ -16,9 +29,6 @@ aboutBtns.forEach(btn => {
 
 ///////////////////////////////////////////////////////////
 // Make mobile navigation work
-
-const btnNavEl = document.querySelector(".btn-mobile-nav");
-const headerEl = document.querySelector(".header");
 
 btnNavEl.addEventListener("click", function () {
   headerEl.classList.toggle("nav-open");
