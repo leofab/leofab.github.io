@@ -550,3 +550,10 @@
 strong {
   font-weight: 500;
 }
+
+.copyright {
+  background-color: #fdf2e9;      /* mesma cor de fundo das outras seções */
+  color: #333;                     /* texto em tom escuro */
+  text-align: center;              /* alinhamento central */
+  padding: 1rem 0;                 /* preenchimento interno */
+}
